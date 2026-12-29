@@ -12,5 +12,5 @@ variable "lex_bot_id" {
 variable "lex_bot_alias_id" {
   description = "ID of the Lex bot alias"
   type        = string
-  default     = "ADD_BOT_ALIAS_ID"
+  default     = "TSTALIASID"
 }
