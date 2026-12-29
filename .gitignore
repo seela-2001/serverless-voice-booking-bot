@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Build output
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local test output
+response.json
+
+# Secrets
+.env
