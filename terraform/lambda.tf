@@ -10,9 +10,9 @@ data "archive_file" "booking_bot" {
 resource "aws_lambda_function" "lambda_function" {
   filename         = data.archive_file.booking_bot.output_path
   source_code_hash = data.archive_file.booking_bot.output_base64sha256
-  function_name = "booking-bot"
-  role          = aws_iam_role.lambda_role.arn
-  handler       = "index.lambda_handler"
+  function_name    = "booking-bot"
+  role             = aws_iam_role.lambda_role.arn
+  handler          = "index.lambda_handler"
 
   runtime = "python3.11"
 
