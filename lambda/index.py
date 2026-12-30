@@ -66,6 +66,14 @@ def find_problem(intent):
             return "Time", "We book every half hour, from 9 AM to 5 PM. What time would you like?"
         if date == now.strftime("%Y-%m-%d") and time <= now.strftime("%H:%M"):
             return "Time", "That time is in the past. What time would you like?"
+    
+    if date and time:
+        taken = table.query(
+            KeyConditionExpression=Key("date").eq(date) & Key("time").eq(time)
+        )["Items"]
+        if taken:
+            return "Time", "That time is already taken. What other time would you like?"
+        
     return None
 
 
