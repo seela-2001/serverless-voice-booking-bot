@@ -142,7 +142,7 @@ pip install pytest boto3
 pytest -q
 ```
 
-GitHub Actions runs the tests, `terraform fmt -check` and `terraform validate` on every push and pull request. Deployment is manual.
+GitHub Actions runs the tests, `terraform fmt -check` and `terraform validate` when Terraform or Lambda code changes. Deployment is manual.
 
 ## Web calling (experimental)
 

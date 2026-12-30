@@ -1,7 +1,13 @@
 name: CI
 on:
   push:
+    paths:
+      - "terraform/**"
+      - "lambda/**"
   pull_request:
+    paths:
+      - "terraform/**"
+      - "lambda/**"
 
   workflow_dispatch:
 
